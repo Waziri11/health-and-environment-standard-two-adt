@@ -1,43 +1,38 @@
 # Health and Environment — Standard Two
 
-Accessible digital textbook with 42 reader pages, English narration and Easy Read, a glossary, and sign-language videos for every page including both covers.
+An accessible, offline-capable textbook with 42 reader pages, English and Easy Read narration, a glossary, written activities, accessible matching, and sign-language videos.
 
-The website is published from the root of `main` through GitHub Pages:
-<https://waziri11.github.io/health-and-environment-standard-two-adt/>
+## Run locally
 
-## Reader files
+Install Node.js, then run `npm start` from this folder. No application packages need installing. Open <http://127.0.0.1:8766/>. Use `npm start -- --port 8767` if that port is already in use.
 
-- `content/pages.json` defines the complete reading order. Sections from the original split pages are consolidated into these 42 HTML files.
-- `content/i18n/en/videos.json` maps `video-N` to `video/page_N.mp4`, using the reader's page counter. Pages 1 and 42 are the front and back covers.
-- `assets/base.bundle.local.js` and the mobile drawer, sign-language player, and independent media helpers are copied from Writing Pupil's Book Standard One. Phone menus use bottom drawers; desktop menus use popovers.
-- `assets/tailwind_css.css` is the stylesheet source. `content/tailwind_output.css` is generated from that source, this book's HTML, and the installed reader runtime.
-- `assets/offline-preloader.js` embeds the current reader pages and JSON configuration for offline access.
+The reader remains a static website. The local server provides byte-range requests for media seeking; it binds only to this computer. Publishing has not been performed as part of the November repair.
 
-## Validate and publish
+## Reader behavior
 
-Run from the repository root:
+- Book content reflows across phones, tablets and desktop screens. Navigation and media controls occupy their own space.
+- The glossary links words to canonical entries, restores keyboard focus when closed, and provides word/definition audio. Relevant book illustrations support 31 entries.
+- Written responses save on the device. Feedback acknowledges ideas without pretending to grade open-ended work. The existing six-tool matching exercise supports keyboard selections, checking, retry and cross-page persistence.
+- Sign video is muted and remains at 1× speed. Green is removed during rendering. Framing is derived from all decoded frames; original video files are retained.
+- Narration highlights its active text or image. Play/pause coordinates with an open sign player at page level. **Exact sentence/sign alignment is not certified:** verified object-level cues can be supplied in `content/sign-segments.json`; empty cue maps intentionally do not invent timing.
+- “Reading options → Save book for offline reading” downloads pages and media. Completion is reported only after all resources have been cached. Offline video seeking supports byte ranges.
 
-```text
-python -X utf8 scripts/verify_deployment.py
-python -X utf8 scripts/verify_review_fixes.py
-node scripts/audit_audio.js
-git diff --check
-```
+## Maintain and verify
 
-When changing reader classes, install `postcss@8.5.6`, `tailwindcss@4.2.4`, `@tailwindcss/postcss@4.2.4`, and `tw-animate-css@1.4.0` in a build directory outside this repository, then run:
+The active reader is `assets/accessible-reader.js`, with shared styles in `assets/accessible-reader.css`. The old bundled runtime and helper sources remain available for reference but are not loaded by the book pages. Stable page and text IDs are preserved.
 
-```text
-node scripts/regenerate_reader_styles.js <build-directory>
-```
+Run `npm run check` for content/reference audits. The browser test scripts use Playwright and installed Chrome; set `PLAYWRIGHT_MODULE` to your Playwright package path and `BOOK_URL` to the running preview if required. Local bundled defaults are provided for this workstation. The full reader test defaults to port 8766.
 
-After changing pages or JSON, update the bundle/cache versions and run:
+For narration and content maintenance, create an isolated Python environment and install `scripts/requirements-review.txt`; FFmpeg and FFprobe must be available. `scripts/repair_narration.py --dry-run` shows outstanding speech changes. The generation report records source hashes and each voice segment. English-origin given names remain English; the explicit African-origin components and requested acronym pronunciations use RehemaNeural.
 
-```text
+After changes to pages, JSON or media, run:
+
+```sh
 node scripts/regenerate_offline_preloader.js
+python3 scripts/generate_offline_manifest.py
+npm run check
 ```
 
-Commit and push to `main`, wait for the **pages build and deployment** workflow to succeed for that commit, and check the public reader's navigation, mobile drawers, narration, and cover videos. Website publication requires no ZIP or SCORM package.
+Increment the version in `assets/config.json`, page asset URLs and `reader-sw.js` together for a new release. To regenerate Tailwind styles, install the versions documented in `scripts/regenerate_reader_styles.js` in an external build folder, then run that script with the folder path.
 
-Before removing media, verify its references in the active HTML, stylesheets, runtime, and localization maps. `verify_deployment.py` checks that all active links resolve and that the media directories contain no unreferenced files. Keep licensing notices, source styles, and reusable validation/generation tools.
-
-To roll back a release, revert its commit on `main` and push the revert so GitHub Pages redeploys the previous working files.
+The November review results, evidence and remaining human-review requirements are in `ACCESSIBILITY_REVIEW_REPORT.md` and `qa/`.

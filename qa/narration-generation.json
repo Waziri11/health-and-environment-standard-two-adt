@@ -1,0 +1,1696 @@
+{
+  "pg001_n0012": {
+    "filename": "pg001_n0012_review17.mp3",
+    "source_sha256": "9525a27599ac3aef324215e0b5989d06c16b829699ed3a759b58256ad0d6f78d",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Publisher: "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 6.648
+  },
+  "pg001_n0020": {
+    "filename": "pg001_n0020_review17.mp3",
+    "source_sha256": "d6fabf523ba45172ff30e590d90a989a71177e2ebedac0c61691b0bb944e188a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 4.776
+  },
+  "pg001_n0015": {
+    "filename": "pg001_n0015_review17.mp3",
+    "source_sha256": "9dd807b71e18844eeb8e2ef05e861c88cc174675bbd6205f83312393ad14d215",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "This book was approved by the Ministry of Education, Science and Technology on 11th September 2024, as a textbook for Standard Two, in Primary Schools in "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " as per 2023 Syllabus."
+      }
+    ],
+    "duration": 16.872
+  },
+  "pg001_n0013": {
+    "filename": "pg001_n0013_review17.mp3",
+    "source_sha256": "6c431289618d99251152bea6f7a8f251d35a5f20662926b1f5c78f25bf40b975",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Author: "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 6.648
+  },
+  "pg011_n0020": {
+    "filename": "pg011_n0020_review17.mp3",
+    "source_sha256": "e7f457589633f2cb6744cfc36c7020c606819b00c1342364f2be74adbdcde651",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Name the things you observed in pictures labelled A through M or heard in their descriptions."
+      }
+    ],
+    "duration": 5.976
+  },
+  "pg006_n0015": {
+    "filename": "pg006_n0015_review17.mp3",
+    "source_sha256": "d14577fff46d8ea895d85c62f0bfc1d4ff662150cc7207a92fd128ac9803154d",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Additional learning resources are available at "
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " e-Library"
+      }
+    ],
+    "duration": 4.824
+  },
+  "pg006_im002": {
+    "filename": "pg006_im002_review17.mp3",
+    "source_sha256": "d6abef2b929a03b9d32035b6dbc546cad1d69c10715343e572677d6e572de1b7",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "QR code for additional learning resources from the "
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " e-Library."
+      }
+    ],
+    "duration": 7.512
+  },
+  "pg011_n0022": {
+    "filename": "pg011_n0022_review17.mp3",
+    "source_sha256": "4fb414540271ec9c533275a7d5c1a86def46db0ff4925956ba56a788e25b8091",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Identify the animals and plants you observed in pictures labelled A through M or heard in their descriptions. Write the names of animals in the Animals column and the names of plants in the Plants column."
+      }
+    ],
+    "duration": 13.056
+  },
+  "pg012_n0028": {
+    "filename": "pg012_n0028_review17.mp3",
+    "source_sha256": "bc3d34994919e54a6d980e5e9070f234344fd1f0c9b11c1b913921e5f01512b0",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Explain the benefits of one of the animals you observed in pictures labelled A through M or heard in their descriptions."
+      }
+    ],
+    "duration": 7.632
+  },
+  "pg012_n0031": {
+    "filename": "pg012_n0031_review17.mp3",
+    "source_sha256": "830ae9e9e346c83af941702e66dcaf1a77c53a859cad8f1c2a84a30cd6531f30",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Explain the benefits of one of the plants you observed in pictures labelled A through M or heard in their descriptions."
+      }
+    ],
+    "duration": 7.44
+  },
+  "pg012_n0035": {
+    "filename": "pg012_n0035_review17.mp3",
+    "source_sha256": "637fa7130d84d775ad63b6837b3df833096ca5a3209140e4dfb006794070daf0",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Identify the living and non-living things you observed in pictures labelled A through M or heard in their descriptions. Write the names of living things in the Living things column and the names of non-living things in the Non-living things column."
+      }
+    ],
+    "duration": 0.84
+  },
+  "pg018_im007": {
+    "filename": "pg018_im007_review17.mp3",
+    "source_sha256": "e57018294c37df21acc6433bc3280054d2374a5865752b14758a388694ee16b3",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Two people ride bicycles beside a road where cars are travelling. A triangular warning sign with a bicycle symbol warns road users to watch for cyclists."
+      }
+    ],
+    "duration": 10.776
+  },
+  "pg019_n0017": {
+    "filename": "pg019_n0017_review17.mp3",
+    "source_sha256": "66201d5a154113a09501a6d43ad9a0f50a50b24c006c493e8a74522005c49723",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " are standard two pupils at "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Mtakuja"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Primary School."
+      }
+    ],
+    "duration": 12.624
+  },
+  "pg019_n0019": {
+    "filename": "pg019_n0019_review17.mp3",
+    "source_sha256": "529ee62cbc499b769c33fdffe913b06fe680c5c08df66e711f41d1b1f51ad6bd",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "One day, "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " went to buy sweets from a shop located across the road."
+      }
+    ],
+    "duration": 11.664
+  },
+  "pg019_n0022": {
+    "filename": "pg019_n0022_review17.mp3",
+    "source_sha256": "24f1fafb56534c099736bafd039a1a80716527e645f56db0df6c3546326c0197",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " broke his arm, and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " sustained bruises on his knees."
+      }
+    ],
+    "duration": 9.816
+  },
+  "pg019_n0031": {
+    "filename": "pg019_n0031_review17.mp3",
+    "source_sha256": "8e35816d64c422aeb6cf27fc7af33961bb2b94ac4bec787eeb2ead552cff9d55",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Why were "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " struck by a motorcycle?"
+      }
+    ],
+    "duration": 10.2
+  },
+  "pg022_im004": {
+    "filename": "pg022_im004_review17.mp3",
+    "source_sha256": "dbd07295709e19f333d3b2c6c3f61a29ad07fe655dcd6378090be20095a37ebd",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Two children walk outside a fenced electrical area. A yellow triangular sign with a lightning bolt warns of electrical danger. They should stay away from the electrical equipment behind the fence."
+      }
+    ],
+    "duration": 9.84
+  },
+  "pg029_n0006": {
+    "filename": "pg029_n0006_review17.mp3",
+    "source_sha256": "483e37d4799cf2111162d55f243aa9750c705f5a06f442f4c79fe85ff7e69a96",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "1. Name the items used for caring for the environment shown or described in pictures labelled A through P."
+      }
+    ],
+    "duration": 7.44
+  },
+  "pg023_im007": {
+    "filename": "pg023_im007_review17.mp3",
+    "source_sha256": "3a544dec2c9028f5fb8b56a742ce97ee0b26ecfd499613b6548330c0f1fddf47",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A man mops a wet floor while a woman is nearby. A warning sign shows a person slipping. It warns people to keep away from the wet floor so they do not slip and fall."
+      }
+    ],
+    "duration": 12.408
+  },
+  "pg034_n0014": {
+    "filename": "pg034_n0014_review17.mp3",
+    "source_sha256": "44a5a958d6328a83e9541f0e8875d51ddd641ecf70f807815cb3b8e649e0e1c3",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "1. What actions are taking place or described in pictures labelled A through D?"
+      }
+    ],
+    "duration": 5.832
+  },
+  "pg034_n0020": {
+    "filename": "pg034_n0020_review17.mp3",
+    "source_sha256": "e129ab02fe73c3d060b154d05a296dba60fc4d7ccb11a07664b5d590005cdf84",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " is a Standard Two pupil at Upepo Primary School."
+      }
+    ],
+    "duration": 5.904
+  },
+  "pg035_n0004": {
+    "filename": "pg035_n0004_review17.mp3",
+    "source_sha256": "8fbf508e39605fe9f3d80cd7e486fca09e1683a8470707d9351ca4b030db3d4a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " told her classmates that she had malaria."
+      }
+    ],
+    "duration": 5.472
+  },
+  "gl061_def": {
+    "filename": "gl061_def_review17.mp3",
+    "source_sha256": "c30697d18d821afbe1151363d13fd351a8b6abfbf9ca773edfa68905d89f5acc",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A living thing that lives in or on another living thing and gets food from it."
+      }
+    ],
+    "duration": 5.304
+  },
+  "pg001_n0006_easy_read": {
+    "filename": "pg001_n0006_easy_read_review17.mp3",
+    "source_sha256": "edcf1087a89643ebf33a0642b25c052d70563c7c87ddfb50fe18b8cf67249ccd",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "The United Republic of "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      }
+    ],
+    "duration": 4.776
+  },
+  "pg001_n0012_easy_read": {
+    "filename": "pg001_n0012_easy_read_review17.mp3",
+    "source_sha256": "9525a27599ac3aef324215e0b5989d06c16b829699ed3a759b58256ad0d6f78d",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Publisher: "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 6.648
+  },
+  "pg015_n0035": {
+    "filename": "pg015_n0035_review17.mp3",
+    "source_sha256": "687fddedbb2906890e9eea67ef543542464b0efd06b7ff3779abff936c1cb04c",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Name the wild animals you observed in pictures labelled A through L or heard in their descriptions."
+      }
+    ],
+    "duration": 6.552
+  },
+  "pg015_n0033": {
+    "filename": "pg015_n0033_review17.mp3",
+    "source_sha256": "71bbb5cccb69bd3baca34fe51273a13daf44bc015f5858c4a79c1d29f380c7b3",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Name the domestic animals you observed in pictures labelled A through L or heard in their descriptions."
+      }
+    ],
+    "duration": 6.888
+  },
+  "gl085_def": {
+    "filename": "gl085_def_review17.mp3",
+    "source_sha256": "85c1094ed35cc58a5cd0598c98f2f4c9fbb0cbcb4a1e7e8f5035ac9d49703034",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A cleaning substance used with water to wash dirt and germs away."
+      }
+    ],
+    "duration": 4.824
+  },
+  "pg006_n0017": {
+    "filename": "pg006_n0017_review17.mp3",
+    "source_sha256": "d6fabf523ba45172ff30e590d90a989a71177e2ebedac0c61691b0bb944e188a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 4.608
+  },
+  "pg001_n0013_easy_read": {
+    "filename": "pg001_n0013_easy_read_review17.mp3",
+    "source_sha256": "6c431289618d99251152bea6f7a8f251d35a5f20662926b1f5c78f25bf40b975",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Author: "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 6.48
+  },
+  "pg001_n0020_easy_read": {
+    "filename": "pg001_n0020_easy_read_review17.mp3",
+    "source_sha256": "d6fabf523ba45172ff30e590d90a989a71177e2ebedac0c61691b0bb944e188a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 4.608
+  },
+  "pg035_n0006": {
+    "filename": "pg035_n0006_review17.mp3",
+    "source_sha256": "9592dd343227a425cc66d9168d962b23056b124dc0aad05b7074b6b0b3996c10",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " explained, as the doctor had told her, that “Malaria is caused by parasites that are transmitted to human through mosquitoes."
+      }
+    ],
+    "duration": 10.44
+  },
+  "pg006_n0017_easy_read": {
+    "filename": "pg006_n0017_easy_read_review17.mp3",
+    "source_sha256": "d6fabf523ba45172ff30e590d90a989a71177e2ebedac0c61691b0bb944e188a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 4.608
+  },
+  "pg011_n0020_easy_read": {
+    "filename": "pg011_n0020_easy_read_review17.mp3",
+    "source_sha256": "e7f457589633f2cb6744cfc36c7020c606819b00c1342364f2be74adbdcde651",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Name the things you observed in pictures labelled A through M or heard in their descriptions."
+      }
+    ],
+    "duration": 5.976
+  },
+  "pg001_n0015_easy_read": {
+    "filename": "pg001_n0015_easy_read_review17.mp3",
+    "source_sha256": "5439a40719ff5e2bc924e417a54669ecaca433f0c964de96120345cd50584ee1",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "The Ministry of Education, Science and Technology approved this book on 11 September 2024.\nThis book is a textbook for Standard 2 in primary schools in "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": ".\nIt follows the 2023 syllabus."
+      }
+    ],
+    "duration": 17.928
+  },
+  "pg011_n0022_easy_read": {
+    "filename": "pg011_n0022_easy_read_review17.mp3",
+    "source_sha256": "4fb414540271ec9c533275a7d5c1a86def46db0ff4925956ba56a788e25b8091",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Identify the animals and plants you observed in pictures labelled A through M or heard in their descriptions. Write the names of animals in the Animals column and the names of plants in the Plants column."
+      }
+    ],
+    "duration": 13.056
+  },
+  "pg006_n0015_easy_read": {
+    "filename": "pg006_n0015_easy_read_review17.mp3",
+    "source_sha256": "bf9f809be1c3a2ec975bdb4a320dc00d95b7c46f403a6a6157d3bd8ee5842271",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "You can find more learning resources at "
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " e-Library."
+      }
+    ],
+    "duration": 7.176
+  },
+  "pg012_n0028_easy_read": {
+    "filename": "pg012_n0028_easy_read_review17.mp3",
+    "source_sha256": "bc3d34994919e54a6d980e5e9070f234344fd1f0c9b11c1b913921e5f01512b0",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Explain the benefits of one of the animals you observed in pictures labelled A through M or heard in their descriptions."
+      }
+    ],
+    "duration": 7.632
+  },
+  "pg015_n0033_easy_read": {
+    "filename": "pg015_n0033_easy_read_review17.mp3",
+    "source_sha256": "71bbb5cccb69bd3baca34fe51273a13daf44bc015f5858c4a79c1d29f380c7b3",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Name the domestic animals you observed in pictures labelled A through L or heard in their descriptions."
+      }
+    ],
+    "duration": 6.888
+  },
+  "pg015_n0035_easy_read": {
+    "filename": "pg015_n0035_easy_read_review17.mp3",
+    "source_sha256": "687fddedbb2906890e9eea67ef543542464b0efd06b7ff3779abff936c1cb04c",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Name the wild animals you observed in pictures labelled A through L or heard in their descriptions."
+      }
+    ],
+    "duration": 6.552
+  },
+  "pg012_n0031_easy_read": {
+    "filename": "pg012_n0031_easy_read_review17.mp3",
+    "source_sha256": "830ae9e9e346c83af941702e66dcaf1a77c53a859cad8f1c2a84a30cd6531f30",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Explain the benefits of one of the plants you observed in pictures labelled A through M or heard in their descriptions."
+      }
+    ],
+    "duration": 7.44
+  },
+  "pg012_n0035_easy_read": {
+    "filename": "pg012_n0035_easy_read_review17.mp3",
+    "source_sha256": "637fa7130d84d775ad63b6837b3df833096ca5a3209140e4dfb006794070daf0",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Identify the living and non-living things you observed in pictures labelled A through M or heard in their descriptions. Write the names of living things in the Living things column and the names of non-living things in the Non-living things column."
+      }
+    ],
+    "duration": 14.64
+  },
+  "pg019_n0020_easy_read": {
+    "filename": "pg019_n0020_easy_read_review17.mp3",
+    "source_sha256": "6fdd3db397711d2e8823968d5134957a5454dc01fa9b97fc1131aab2753c7705",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " crossed part of the road without a children’s crossing sign."
+      }
+    ],
+    "duration": 9.84
+  },
+  "pg019_n0019_easy_read": {
+    "filename": "pg019_n0019_easy_read_review17.mp3",
+    "source_sha256": "502a8603802598ee85f3510b5874a864ffcb291dd91bb7ec9a9e6805a2f4235b",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "One day, "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " went to buy sweets from a shop across the road."
+      }
+    ],
+    "duration": 10.896
+  },
+  "pg019_n0021_easy_read": {
+    "filename": "pg019_n0021_easy_read_review17.mp3",
+    "source_sha256": "bc9d864ea1012152ac205726a5bdc7ce666e99ec1cc56870b12f3783134a6002",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "While "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " were crossing, a motorcycle hit them."
+      }
+    ],
+    "duration": 10.92
+  },
+  "pg019_n0022_easy_read": {
+    "filename": "pg019_n0022_easy_read_review17.mp3",
+    "source_sha256": "4dc87d7c950272fcec1316695b535ec14f922bc7269c3201b81495e8ead8d3b9",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " broke his arm.\n"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " had bruises on his knees."
+      }
+    ],
+    "duration": 8.712
+  },
+  "pg019_n0031_easy_read": {
+    "filename": "pg019_n0031_easy_read_review17.mp3",
+    "source_sha256": "936648e19dff72df0684e63e4ba8e91af1337d54a75a70389a2f3bf242867dfe",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Why did a motorcycle hit "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      }
+    ],
+    "duration": 8.448
+  },
+  "pg019_n0017_easy_read": {
+    "filename": "pg019_n0017_easy_read_review17.mp3",
+    "source_sha256": "efc2a81c98b09320a7b4ba886cc7c048c6d0930403da335ff3e48b87b4213d40",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " are pupils in standard 2 at "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Mtakuja"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Primary School."
+      }
+    ],
+    "duration": 12.816
+  },
+  "pg029_n0006_easy_read": {
+    "filename": "pg029_n0006_easy_read_review17.mp3",
+    "source_sha256": "483e37d4799cf2111162d55f243aa9750c705f5a06f442f4c79fe85ff7e69a96",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "1. Name the items used for caring for the environment shown or described in pictures labelled A through P."
+      }
+    ],
+    "duration": 7.44
+  },
+  "pg019_n0023_easy_read": {
+    "filename": "pg019_n0023_easy_read_review17.mp3",
+    "source_sha256": "6e4bb3fcf88bc42e7cbb7f10acc655e77d247e5010579833c138f6cf91c35cf5",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Their classmates called a teacher.\nThe teacher took "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sopwe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipepe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " to the hospital for treatment."
+      }
+    ],
+    "duration": 13.392
+  },
+  "pg034_n0014_easy_read": {
+    "filename": "pg034_n0014_easy_read_review17.mp3",
+    "source_sha256": "44a5a958d6328a83e9541f0e8875d51ddd641ecf70f807815cb3b8e649e0e1c3",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "1. What actions are taking place or described in pictures labelled A through D?"
+      }
+    ],
+    "duration": 5.832
+  },
+  "pg034_n0021_easy_read": {
+    "filename": "pg034_n0021_easy_read_review17.mp3",
+    "source_sha256": "d6be4cef1e71f5bd3a540003c59e86504f9737eb61d19a5e35688ceb7b0f0830",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "One day, "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " had a high fever.\nSomeone took her"
+      }
+    ],
+    "duration": 7.944
+  },
+  "pg035_n0004_easy_read": {
+    "filename": "pg035_n0004_easy_read_review17.mp3",
+    "source_sha256": "8fbf508e39605fe9f3d80cd7e486fca09e1683a8470707d9351ca4b030db3d4a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " told her classmates that she had malaria."
+      }
+    ],
+    "duration": 5.472
+  },
+  "pg034_n0020_easy_read": {
+    "filename": "pg034_n0020_easy_read_review17.mp3",
+    "source_sha256": "095a506fb3075c4cf722f742128cedd2bab5fede18debb77e7aa02eb92e500e3",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " is a pupil in Standard 2 at "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Upepo"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Primary School."
+      }
+    ],
+    "duration": 9.024
+  },
+  "pg002_n0006": {
+    "filename": "pg002_n0006_review17.mp3",
+    "source_sha256": "d6fabf523ba45172ff30e590d90a989a71177e2ebedac0c61691b0bb944e188a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 4.608
+  },
+  "pg035_n0006_easy_read": {
+    "filename": "pg035_n0006_easy_read_review17.mp3",
+    "source_sha256": "47153d18c44958acded935a930e036e2c9db1af62859f7cfa345963b75d9fc25",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chausiku"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " explained what the doctor had told her:\n\"Malaria is caused by parasites.\nMosquitoes transmit the parasites to humans.\""
+      }
+    ],
+    "duration": 12.384
+  },
+  "pg002_n0002": {
+    "filename": "pg002_n0002_review17.mp3",
+    "source_sha256": "f3024a4e5cbd54f3dfec8036040474299fd0cbbdd4a508806433ddc5f4ed1717",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education 2019"
+      }
+    ],
+    "duration": 5.568
+  },
+  "pg002_n0007": {
+    "filename": "pg002_n0007_review17.mp3",
+    "source_sha256": "bd460dd432b6479f98e88664e216541bf1b4e666498452cf0ab3b0140c569316",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Mikocheni"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Area"
+      }
+    ],
+    "duration": 3.936
+  },
+  "pg002_n0010": {
+    "filename": "pg002_n0010_review17.mp3",
+    "source_sha256": "e415b7be0981cb99cdd47dc23e30d4a2500fd3f0a1372035aa822ba038d0d483",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "14112 "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Dar es Salaam"
+      }
+    ],
+    "duration": 5.4
+  },
+  "pg002_n0008": {
+    "filename": "pg002_n0008_review17.mp3",
+    "source_sha256": "dda57f69c0ddb6142b40fe3213fe66bc2a6239853ab820ebe0e6b168598c6214",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "132 Ali Hassan "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Mwinyi"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Road"
+      }
+    ],
+    "duration": 6.888
+  },
+  "pg002_n0014": {
+    "filename": "pg002_n0014_review17.mp3",
+    "source_sha256": "d49c2f5028f8f53a532fafbc08a222c461a6e74bf352a47d89ca36a365c468cc",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "All rights reserved. No part of this book may be reproduced, stored in any retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording or otherwise, without prior written permission of the "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education."
+      }
+    ],
+    "duration": 22.848
+  },
+  "pg004_n0005": {
+    "filename": "pg004_n0005_review17.mp3",
+    "source_sha256": "f1498da5998cb9262bf383e0968dfde41b714d9202c180772d0453070982db96",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Dr Cyrus "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Rumisha"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "sua"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "), Mr Marcus I. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipangule"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and Ms Pamela R. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Chalo"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "), and Ms "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Neema"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " M. Thomas (SQA)"
+      }
+    ],
+    "duration": 23.208
+  },
+  "pg004_n0007": {
+    "filename": "pg004_n0007_review17.mp3",
+    "source_sha256": "56d81209f12ec4995d4db2bbaf63574574362e41b9c7f242f9f6acfa7a0f3ddd",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Dr Felista W. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Mwingira"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "duse"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "), Dr Charles "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Lyimo"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "sua"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": ") and Dr Leonard "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Bakize"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "yudizim"
+      }
+    ],
+    "duration": 18.216
+  },
+  "pg004_n0003": {
+    "filename": "pg004_n0003_review17.mp3",
+    "source_sha256": "bb8852afe3e1be03ebacf7e8798c5204f2962c3eb79f136308ef60c71ce0a020",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "The "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education ("
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": ") would like to acknowledge the contribution of all public and private institutions that participated in one way or another in preparing this textbook. In particular, "
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " wishes to thank the University of "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Dar es Salaam"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "yudizim"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "), the "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Dar es Salaam"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " University College of Education ("
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "duse"
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Sokoine"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " University of Agriculture ("
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "sua"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "), teachers’ colleges, the School Quality Assurance (SQA) Department and primary schools. Besides, the following individuals are also acknowledged."
+      }
+    ],
+    "duration": 56.568
+  },
+  "pg004_n0013": {
+    "filename": "pg004_n0013_review17.mp3",
+    "source_sha256": "466791406a11b933177bde1515a47f7e6bf5e278aee1da2d1c097ab476ed10d3",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Mr Chrisant Ignas ("
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      }
+    ],
+    "duration": 4.608
+  },
+  "pg004_n0015": {
+    "filename": "pg004_n0015_review17.mp3",
+    "source_sha256": "0cbea809a75efd6f46ba5fa8b73713c6cb8c45f221f04ef7f9567e72a3c04028",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Mr Marcus I. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Kipangule"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      }
+    ],
+    "duration": 6.192
+  },
+  "pg004_n0009": {
+    "filename": "pg004_n0009_review17.mp3",
+    "source_sha256": "af3164b704c8c19abe9f6f54918ce47d96bbd8926a6fbbdf6cfef4e16eeb3263",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Ms "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Rehema"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " H. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Maganga"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      }
+    ],
+    "duration": 9.384
+  },
+  "pg004_n0016": {
+    "filename": "pg004_n0016_review17.mp3",
+    "source_sha256": "f84be84a7c538e40f94bf42fad607b4091647166ad882e85e61539821e2d26c8",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " also appreciates the contributions of the primary school teachers and pupils who participated in the trial phase of the manuscript."
+      }
+    ],
+    "duration": 10.056
+  },
+  "pg005_n0002": {
+    "filename": "pg005_n0002_review17.mp3",
+    "source_sha256": "ffaf12040537dcce4536afea8e183a8f10a18591e3368146027b5520a239c624",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Lastly, the Institute would like to thank the Government of the United Republic of "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " for the financial support and supervision that facilitated the translation of the Kiswahili manuscript into English and the publishing of this textbook."
+      }
+    ],
+    "duration": 17.232
+  },
+  "pg005_n0005": {
+    "filename": "pg005_n0005_review17.mp3",
+    "source_sha256": "d6fabf523ba45172ff30e590d90a989a71177e2ebedac0c61691b0bb944e188a",
+    "segments": [
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education"
+      }
+    ],
+    "duration": 4.608
+  },
+  "pg004_n0011": {
+    "filename": "pg004_n0011_review17.mp3",
+    "source_sha256": "2596e662a92cdf1a6b8c6ffa0d6ac6398b1da65b06cd6a09062ce35665db6384",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Mr "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Fikiri"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " A. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Msimbe"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " and Mr Hance E. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Wawar"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "tie"
+      }
+    ],
+    "duration": 13.56
+  },
+  "pg005_n0003": {
+    "filename": "pg005_n0003_review17.mp3",
+    "source_sha256": "424382ad9b064ce9b353fde5b4b9817b454292e39053437146015d69d9520aec",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Dr Aneth A. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Komba"
+      }
+    ],
+    "duration": 4.152
+  },
+  "pg005_signature": {
+    "filename": "pg005_signature_review17.mp3",
+    "source_sha256": "4f5294fc72cdc086429040afd3caa69b56c9457a493fa28f62d3b3e97e140a28",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Signature of Dr Aneth A. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Komba"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": ", Director General of the "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education."
+      }
+    ],
+    "duration": 12.24
+  },
+  "cover_back": {
+    "filename": "cover_back_review17.mp3",
+    "source_sha256": "933fc8ef72342e3627ab669afb6d30ad47fdb48144537daf48cdf8e9bd15718a",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Back cover of Health and Environment Pupil’s Book Standard Two. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education. Not for sale."
+      }
+    ],
+    "duration": 11.424
+  },
+  "cover_front": {
+    "filename": "cover_front_review17.mp3",
+    "source_sha256": "f0e0c21b3bf425f97e14a9f7cc85552bcf8055aa2c4cb0dff6e9b1d447c1dce7",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Front cover. Health and Environment. Pupil’s Book. Standard Two. "
+      },
+      {
+        "voice": "sw-TZ-RehemaNeural",
+        "spoken": "Tanzania"
+      },
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": " Institute of Education. The illustration shows pupils caring for a garden and pupils crossing the road at a pedestrian crossing."
+      }
+    ],
+    "duration": 19.656
+  },
+  "gl102": {
+    "filename": "gl102_review17.mp3",
+    "source_sha256": "100a07d1e4368153d76b4b078ebabb41a7b313ec1453851324582440c38473a1",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "broom"
+      }
+    ],
+    "duration": 1.872
+  },
+  "gl103": {
+    "filename": "gl103_review17.mp3",
+    "source_sha256": "f6cc5b085b61387ac2c125bd1289137d02bc58a07af9a766fa0de45e0e5066f8",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "grass"
+      }
+    ],
+    "duration": 1.872
+  },
+  "gl102_def": {
+    "filename": "gl102_def_review17.mp3",
+    "source_sha256": "0b0b0c28e30a62e44267575e5e6de6efe7910f9702e15a4138e4f2de31a082f7",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A tool with a long handle and a brush or bundle of twigs, used for sweeping."
+      }
+    ],
+    "duration": 5.472
+  },
+  "gl103_def": {
+    "filename": "gl103_def_review17.mp3",
+    "source_sha256": "9a4a2bad04057806d539d87ed1bb8dcd487123de3b48418a1bad18b031a7840f",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A plant with narrow green leaves that often covers the ground."
+      }
+    ],
+    "duration": 4.488
+  },
+  "gl104": {
+    "filename": "gl104_review17.mp3",
+    "source_sha256": "e93d59a02163f846fecf6bb6bd7135d093d8e40b46b1e5c2dda57cd74e655e1e",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "soil"
+      }
+    ],
+    "duration": 1.872
+  },
+  "gl104_def": {
+    "filename": "gl104_def_review17.mp3",
+    "source_sha256": "c0363e38f4e671b7b804c3d06decd166ea2be5704c7b643082ad6957795a82ba",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "The loose material on the ground in which many plants grow."
+      }
+    ],
+    "duration": 4.296
+  },
+  "gl105": {
+    "filename": "gl105_review17.mp3",
+    "source_sha256": "19b25856e1c150ca834cffc8b59b23adbd0ec0389e58eb22b3b64768098d002b",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "seed"
+      }
+    ],
+    "duration": 1.872
+  },
+  "gl106": {
+    "filename": "gl106_review17.mp3",
+    "source_sha256": "8d9b917ef1b973c135f2123af6d461fed5c18ed9d668feee2d3cb3c3c69b1edb",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "seedling"
+      }
+    ],
+    "duration": 1.872
+  },
+  "gl105_def": {
+    "filename": "gl105_def_review17.mp3",
+    "source_sha256": "499e3a553cdb9e11a11b6b3b19a5447f9e31f79d8b0219b2062d4c5b4e558c62",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "The part of a plant from which a new plant can grow."
+      }
+    ],
+    "duration": 3.792
+  },
+  "gl106_def": {
+    "filename": "gl106_def_review17.mp3",
+    "source_sha256": "f47c40878c60c2c65728c14ca4788aa6b3b19850efaf407db9e17a1979001ab2",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A young plant that has started growing from a seed."
+      }
+    ],
+    "duration": 3.936
+  },
+  "gl107": {
+    "filename": "gl107_review17.mp3",
+    "source_sha256": "4b767472063698e0c32ea10dd130b147c0cf1527d0f6571d8f7ad643d888a9d5",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "emergency exit"
+      }
+    ],
+    "duration": 2.4
+  },
+  "gl107_def": {
+    "filename": "gl107_def_review17.mp3",
+    "source_sha256": "e5801519cd5a970e1a95e7aee3f9a98731ecc82fd81452472ca97f6362ddb964",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A way out of a building that people can use quickly when there is danger."
+      }
+    ],
+    "duration": 4.944
+  },
+  "gl108": {
+    "filename": "gl108_review17.mp3",
+    "source_sha256": "ae80c184961f8640e6dec0fca5bdef0ddb038ad191ddb4c2e80ba8689c3a7e90",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "electricity"
+      }
+    ],
+    "duration": 2.016
+  },
+  "gl109": {
+    "filename": "gl109_review17.mp3",
+    "source_sha256": "91581f6b3064cd47763a38e587e0e375fe53926e95acef160a232c2550e690e2",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "cyclist"
+      }
+    ],
+    "duration": 1.896
+  },
+  "gl108_def": {
+    "filename": "gl108_def_review17.mp3",
+    "source_sha256": "51a46911cb246b544734e42d4478769ad0c719624351bbec00f77174e9aae40f",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A form of energy used to power lights and machines. Electrical equipment can be dangerous to touch."
+      }
+    ],
+    "duration": 7.944
+  },
+  "gl109_def": {
+    "filename": "gl109_def_review17.mp3",
+    "source_sha256": "d1f9c58c20193eb7e5bcf67c06575f71af7b828ea8c6ad8832999979a837f9b1",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A person who rides a bicycle."
+      }
+    ],
+    "duration": 2.976
+  },
+  "gl110": {
+    "filename": "gl110_review17.mp3",
+    "source_sha256": "1f78914538f72cfb48bb6a841b9ea906f9e47b320b7ddc25fd09303bb1a15d48",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "bicycle warning sign"
+      }
+    ],
+    "duration": 2.568
+  },
+  "gl110_def": {
+    "filename": "gl110_def_review17.mp3",
+    "source_sha256": "462e00de53b497ca80e4d1932c059fbcabc145284b8009f49a1ba7adaeece10d",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A road sign that warns road users to watch for people riding bicycles."
+      }
+    ],
+    "duration": 5.28
+  },
+  "gl111": {
+    "filename": "gl111_review17.mp3",
+    "source_sha256": "750cfe5c94c6b2f63d3b293bdf763cd678b99a0fada8cc984e5c046681b49057",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "pedestrian"
+      }
+    ],
+    "duration": 1.92
+  },
+  "gl112": {
+    "filename": "gl112_review17.mp3",
+    "source_sha256": "c8412635b84f5973d623125c8be58579f3d48ca5e0f15f7b555e3e82de07d385",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "zebra crossing"
+      }
+    ],
+    "duration": 2.208
+  },
+  "gl111_def": {
+    "filename": "gl111_def_review17.mp3",
+    "source_sha256": "95691a7d727366fbdcbc30b9f322836c9dd61ac67220dfbfbc46e1a5843c281c",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A person who is walking, especially beside or across a road."
+      }
+    ],
+    "duration": 5.04
+  },
+  "gl112_def": {
+    "filename": "gl112_def_review17.mp3",
+    "source_sha256": "cf6557f9487e613b22452b1cc953fdb5435af5b659fb98a99495c0b80f3dc33a",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A marked part of a road where people can cross, usually shown by stripes."
+      }
+    ],
+    "duration": 5.448
+  },
+  "gl113_def": {
+    "filename": "gl113_def_review17.mp3",
+    "source_sha256": "87c6f4e3492fcb961f05d24829dd1691904f631bceab1143c9e25d3c4d5607e5",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Information and communication technology: tools such as computers, phones and radios used to find and share information."
+      }
+    ],
+    "duration": 8.304
+  },
+  "gl113": {
+    "filename": "gl113_review17.mp3",
+    "source_sha256": "bc1ccfebaf4130bc34322a99fb2e80b0fb593d55cb1c181f8e84958d6a52d73b",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "ICT"
+      }
+    ],
+    "duration": 1.872
+  },
+  "pg017_im008": {
+    "filename": "pg017_im008_review17.mp3",
+    "source_sha256": "114373cf667a2629a401ec7c0a4034666d75902e5f334ec9daba95c749026762",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A cartoon character holds a triangular warning sign with a bicycle symbol. The sign warns road users to watch for cyclists."
+      }
+    ],
+    "duration": 9.168
+  },
+  "pg018_im008": {
+    "filename": "pg018_im008_review17.mp3",
+    "source_sha256": "eb97f43774c6e0d6ce2a153326ca2749eb08f8c913987c2520a37218c6cc2f1d",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "Two children walk beside roadworks. A triangular roadwork warning sign and a blue direction sign stand in front of a barrier around the work area."
+      }
+    ],
+    "duration": 10.296
+  },
+  "pg027_im003": {
+    "filename": "pg027_im003_review17.mp3",
+    "source_sha256": "349dce6da10e64b1828c92e8a4ba27e6486eeee0c339a3f5599c40c921e84874",
+    "segments": [
+      {
+        "voice": "en-TZ-ImaniNeural",
+        "spoken": "A long metal cutting tool with a wooden handle and a curved blade."
+      }
+    ],
+    "duration": 4.608
+  }
+}

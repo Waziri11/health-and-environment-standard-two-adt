@@ -1,0 +1,11 @@
+{
+  "offlineNavigation": true,
+  "offlineAudio": true,
+  "offlineVideo": true,
+  "offlineSeeking": true,
+  "rangeResponse": {
+    "status": 206,
+    "length": 100,
+    "range": "bytes 0-99/348760"
+  }
+}

@@ -1,0 +1,638 @@
+[
+  {
+    "page": "index.html",
+    "video": 1,
+    "errors": [],
+    "duration": 13.4,
+    "pixels": {
+      "transparent": 347352,
+      "opaque": 157108,
+      "green": 54,
+      "total": 504960
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true,
+    "narration": true
+  },
+  {
+    "page": "pg003_sec001.html",
+    "video": 4,
+    "errors": [],
+    "duration": 59,
+    "pixels": {
+      "transparent": 553404,
+      "opaque": 173519,
+      "green": 1,
+      "total": 728320
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg005_sec001.html",
+    "video": 6,
+    "errors": [],
+    "duration": 30.24,
+    "pixels": {
+      "transparent": 266832,
+      "opaque": 173353,
+      "green": 0,
+      "total": 441600
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg001_sec001.html",
+    "video": 2,
+    "errors": [],
+    "duration": 96.2,
+    "pixels": {
+      "transparent": 286258,
+      "opaque": 167422,
+      "green": 0,
+      "total": 455040
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg004_sec001.html",
+    "video": 5,
+    "errors": [],
+    "duration": 97.72,
+    "pixels": {
+      "transparent": 555263,
+      "opaque": 171697,
+      "green": 1,
+      "total": 728320
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg002_sec001.html",
+    "video": 3,
+    "errors": [],
+    "duration": 124.36,
+    "pixels": {
+      "transparent": 283802,
+      "opaque": 174293,
+      "green": 0,
+      "total": 459520
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg007_sec001.html",
+    "video": 8,
+    "errors": [],
+    "duration": 47.84,
+    "pixels": {
+      "transparent": 558699,
+      "opaque": 168209,
+      "green": 1,
+      "total": 728320
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg006_sec001.html",
+    "video": 7,
+    "errors": [],
+    "duration": 104.52,
+    "pixels": {
+      "transparent": 558877,
+      "opaque": 168121,
+      "green": 1,
+      "total": 728320
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true,
+    "narration": true
+  },
+  {
+    "page": "pg010_sec001.html",
+    "video": 11,
+    "errors": [],
+    "duration": 55.4,
+    "pixels": {
+      "transparent": 283431,
+      "opaque": 170177,
+      "green": 1,
+      "total": 455040
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg009_sec001.html",
+    "video": 10,
+    "errors": [],
+    "duration": 81.04,
+    "pixels": {
+      "transparent": 321333,
+      "opaque": 168803,
+      "green": 0,
+      "total": 491520
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg008_sec001.html",
+    "video": 9,
+    "errors": [],
+    "duration": 93.32,
+    "pixels": {
+      "transparent": 325498,
+      "opaque": 169103,
+      "green": 0,
+      "total": 496000
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg011_sec001.html",
+    "video": 12,
+    "errors": [],
+    "duration": 48.84,
+    "pixels": {
+      "transparent": 295912,
+      "opaque": 166557,
+      "green": 4,
+      "total": 464000
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg012_sec001.html",
+    "video": 13,
+    "errors": [],
+    "duration": 72.04,
+    "pixels": {
+      "transparent": 285098,
+      "opaque": 173021,
+      "green": 0,
+      "total": 459520
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg014_sec001.html",
+    "video": 15,
+    "errors": [],
+    "duration": 77.56,
+    "pixels": {
+      "transparent": 308117,
+      "opaque": 168562,
+      "green": 0,
+      "total": 478080
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true,
+    "narration": true
+  },
+  {
+    "page": "pg013_sec001.html",
+    "video": 14,
+    "errors": [],
+    "duration": 86.84,
+    "pixels": {
+      "transparent": 310466,
+      "opaque": 170667,
+      "green": 0,
+      "total": 482560
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg015_sec001.html",
+    "video": 16,
+    "errors": [],
+    "duration": 49.28,
+    "pixels": {
+      "transparent": 300059,
+      "opaque": 172138,
+      "green": 1,
+      "total": 473600
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg018_sec001.html",
+    "video": 19,
+    "errors": [],
+    "duration": 27.36,
+    "pixels": {
+      "transparent": 260065,
+      "opaque": 175379,
+      "green": 5,
+      "total": 437120
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg016_sec001.html",
+    "video": 17,
+    "errors": [],
+    "duration": 61.92,
+    "pixels": {
+      "transparent": 310946,
+      "opaque": 165800,
+      "green": 1,
+      "total": 478080
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg017_sec001.html",
+    "video": 18,
+    "errors": [],
+    "duration": 98.64,
+    "pixels": {
+      "transparent": 305717,
+      "opaque": 175066,
+      "green": 2,
+      "total": 482560
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg022_sec001.html",
+    "video": 23,
+    "errors": [],
+    "duration": 45.32,
+    "pixels": {
+      "transparent": 281480,
+      "opaque": 171960,
+      "green": 2,
+      "total": 455040
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg020_sec001.html",
+    "video": 21,
+    "errors": [],
+    "duration": 118.84,
+    "pixels": {
+      "transparent": 285270,
+      "opaque": 172642,
+      "green": 1,
+      "total": 459520
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg023_sec001.html",
+    "video": 24,
+    "errors": [],
+    "duration": 19.96,
+    "pixels": {
+      "transparent": 223607,
+      "opaque": 170904,
+      "green": 0,
+      "total": 396160
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true,
+    "narration": true
+  },
+  {
+    "page": "pg021_sec001.html",
+    "video": 22,
+    "errors": [],
+    "duration": 118.28,
+    "pixels": {
+      "transparent": 287836,
+      "opaque": 170059,
+      "green": 0,
+      "total": 459520
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg019_sec001.html",
+    "video": 20,
+    "errors": [],
+    "duration": 161.72,
+    "pixels": {
+      "transparent": 294115,
+      "opaque": 172721,
+      "green": 10,
+      "total": 468480
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg027_sec001.html",
+    "video": 28,
+    "errors": [],
+    "duration": 18.72,
+    "pixels": {
+      "transparent": 229987,
+      "opaque": 169262,
+      "green": 0,
+      "total": 400640
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg025_sec001.html",
+    "video": 26,
+    "errors": [],
+    "duration": 40.48,
+    "pixels": {
+      "transparent": 271711,
+      "opaque": 172691,
+      "green": 8,
+      "total": 446080
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg028_sec001.html",
+    "video": 29,
+    "errors": [],
+    "duration": 20.04,
+    "pixels": {
+      "transparent": 261983,
+      "opaque": 169277,
+      "green": 0,
+      "total": 432640
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg026_sec001.html",
+    "video": 27,
+    "errors": [],
+    "duration": 45.8,
+    "pixels": {
+      "transparent": 288732,
+      "opaque": 164934,
+      "green": 1,
+      "total": 455040
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg024_sec001.html",
+    "video": 25,
+    "errors": [],
+    "duration": 84.44,
+    "pixels": {
+      "transparent": 333157,
+      "opaque": 170200,
+      "green": 0,
+      "total": 504960
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg030_sec001.html",
+    "video": 31,
+    "errors": [],
+    "duration": 29.52,
+    "pixels": {
+      "transparent": 292153,
+      "opaque": 170419,
+      "green": 1,
+      "total": 464000
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg031_sec001.html",
+    "video": 32,
+    "errors": [],
+    "duration": 40.84,
+    "pixels": {
+      "transparent": 297343,
+      "opaque": 169692,
+      "green": 0,
+      "total": 468480
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg029_sec001.html",
+    "video": 30,
+    "errors": [],
+    "duration": 61.12,
+    "pixels": {
+      "transparent": 305007,
+      "opaque": 167138,
+      "green": 1,
+      "total": 473600
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg033_sec001.html",
+    "video": 34,
+    "errors": [],
+    "duration": 71.2,
+    "pixels": {
+      "transparent": 305979,
+      "opaque": 170742,
+      "green": 0,
+      "total": 478080
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg034_sec001.html",
+    "video": 35,
+    "errors": [],
+    "duration": 76.08,
+    "pixels": {
+      "transparent": 279922,
+      "opaque": 169158,
+      "green": 0,
+      "total": 450560
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg032_sec001.html",
+    "video": 33,
+    "errors": [],
+    "duration": 92.64,
+    "pixels": {
+      "transparent": 323748,
+      "opaque": 161960,
+      "green": 0,
+      "total": 487040
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true,
+    "narration": true
+  },
+  {
+    "page": "pg037_sec001.html",
+    "video": 38,
+    "errors": [],
+    "duration": 38.28,
+    "pixels": {
+      "transparent": 299795,
+      "opaque": 167285,
+      "green": 0,
+      "total": 468480
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg038_sec001.html",
+    "video": 39,
+    "errors": [],
+    "duration": 59.72,
+    "pixels": {
+      "transparent": 336970,
+      "opaque": 166601,
+      "green": 0,
+      "total": 504960
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg035_sec001.html",
+    "video": 36,
+    "errors": [],
+    "duration": 125.36,
+    "pixels": {
+      "transparent": 298991,
+      "opaque": 168099,
+      "green": 0,
+      "total": 468480
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg036_sec001.html",
+    "video": 37,
+    "errors": [],
+    "duration": 84.92,
+    "pixels": {
+      "transparent": 318583,
+      "opaque": 166956,
+      "green": 4,
+      "total": 487040
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "back-cover.html",
+    "video": 42,
+    "errors": [],
+    "duration": 12.2,
+    "pixels": {
+      "transparent": 310812,
+      "opaque": 157166,
+      "green": 65,
+      "total": 468480
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true,
+    "narration": true
+  },
+  {
+    "page": "pg040_sec001.html",
+    "video": 41,
+    "errors": [],
+    "duration": 48.88,
+    "pixels": {
+      "transparent": 291903,
+      "opaque": 180141,
+      "green": 1,
+      "total": 473600
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  },
+  {
+    "page": "pg039_sec001.html",
+    "video": 40,
+    "errors": [],
+    "duration": 90.96,
+    "pixels": {
+      "transparent": 352109,
+      "opaque": 161130,
+      "green": 0,
+      "total": 514560
+    },
+    "seek": true,
+    "complete": true,
+    "muted": true
+  }
+]

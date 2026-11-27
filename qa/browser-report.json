@@ -1,0 +1,2116 @@
+{
+  "base": "http://127.0.0.1:8766/",
+  "started": "2026-11-27T15:15:11.345Z",
+  "layouts": [
+    {
+      "page": "index.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg001_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg002_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg003_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg004_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg005_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg006_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg007_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg008_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg009_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg010_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg011_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg012_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg013_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg014_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg015_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg016_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg017_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg018_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg019_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg020_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg021_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg022_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg023_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg024_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg025_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg026_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg027_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg028_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg029_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg030_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg031_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg032_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg033_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg034_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg035_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg036_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg037_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg038_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg039_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg040_sec001.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "back-cover.html",
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg001_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg002_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg003_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg004_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg005_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg006_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg007_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg008_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg009_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg010_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg011_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg012_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg013_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg014_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg015_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg016_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg017_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg018_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg019_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg020_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg021_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg022_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg023_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg024_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg025_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg026_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg027_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg028_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg029_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg030_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg031_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg032_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg033_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg034_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg035_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg036_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg037_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg038_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg039_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg040_sec001.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "back-cover.html",
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "index.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg001_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg002_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg003_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg004_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg005_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg006_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg007_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg008_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg009_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg010_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg011_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg012_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg013_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg014_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg015_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg016_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg017_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg018_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg019_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg020_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg021_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg022_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg023_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg024_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg025_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg026_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg027_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg028_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg029_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg030_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg031_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg032_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg033_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg034_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg035_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg036_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg037_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg038_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg039_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg040_sec001.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "back-cover.html",
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "index.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg001_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg002_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg003_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg004_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg005_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg006_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg007_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg008_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg009_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg010_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg011_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg012_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg013_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg014_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg015_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg016_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg017_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg018_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg019_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg020_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg021_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg022_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg023_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg024_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg025_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg026_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg027_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg028_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg029_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg030_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg031_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg032_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg033_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg034_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg035_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg036_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg037_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg038_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg039_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg040_sec001.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "back-cover.html",
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg001_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg002_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg003_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg004_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg005_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg006_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg007_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg008_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg009_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg010_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg011_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg012_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg013_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg014_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg015_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg016_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg017_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg018_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg019_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg020_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg021_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg022_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg023_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg024_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg025_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg026_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg027_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg028_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg029_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg030_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg031_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg032_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg033_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg034_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg035_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg036_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg037_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg038_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg039_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "pg040_sec001.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    },
+    {
+      "page": "back-cover.html",
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "visible": "1",
+      "missingAlt": [],
+      "unlabelled": [],
+      "overflow": []
+    }
+  ],
+  "interactions": [
+    "matching: empty, correct, incorrect, change, cross-page persistence, retry",
+    "open response: empty, submit, persistence",
+    "glossary: exact entry, keyboard activation, Escape, focus return",
+    "Easy Read switches text and narration IDs",
+    "contents: complete reading order and search",
+    "320px reflow on contents, introduction, printed pages 4/7 and matching"
+  ],
+  "failures": [],
+  "finished": "2026-11-27T15:15:26.381Z"
+}

@@ -59,7 +59,7 @@ for index, entry in enumerate(pages, 1):
     if page.meta.get('page-section-id') != str(index):
         ERRORS.append(f'{entry["href"]}: incorrect reader page index')
     html = page.path.read_text(encoding='utf-8')
-    for asset in ['assets/base.bundle.local.js', 'assets/offline-preloader.js', 'content/tailwind_output.css']:
+    for asset in ['assets/accessible-reader.js', 'assets/offline-preloader.js', 'content/tailwind_output.css']:
         if f'{asset}?v={version}' not in html:
             ERRORS.append(f'{entry["href"]}: stale cache version for {asset}')
 
@@ -99,7 +99,7 @@ unused_images = [path.name for path in (ROOT / 'images').iterdir() if path.is_fi
 if unused_images:
     ERRORS.append(f'Unreferenced images: {unused_images}')
 
-runtime = (ROOT / 'assets/base.bundle.local.js').read_text(encoding='utf-8')
+runtime = (ROOT / 'assets/accessible-reader.js').read_text(encoding='utf-8')
 for path in re.findall(r'[\"\'](\./assets/[^\"\']+)[\"\']', runtime):
     if '${' not in path and not path.endswith('/'):
         reference(path, ROOT / 'index.html')

@@ -6,7 +6,8 @@
       "activity",
       "activities"
     ],
-    "emoji": "✍️🎒"
+    "emoji": "",
+    "audioId": "gl001"
   },
   "adhere": {
     "word": "adhere",
@@ -15,21 +16,11 @@
       "adhere",
       "adheres",
       "adhered",
-      "adhering"
-    ],
-    "emoji": "✅📏"
-  },
-  "adherence": {
-    "word": "adherence",
-    "definition": "following rules or instructions carefully.",
-    "variations": [
-      "adhere",
-      "adheres",
-      "adhered",
       "adhering",
       "adherence"
     ],
-    "emoji": "✅📏"
+    "emoji": "",
+    "audioId": "gl002"
   },
   "animal": {
     "word": "animal",
@@ -38,7 +29,8 @@
       "animal",
       "animals"
     ],
-    "emoji": "🐘🐄"
+    "emoji": "",
+    "audioId": "gl004"
   },
   "antelopes": {
     "word": "antelopes",
@@ -47,7 +39,10 @@
       "antelope",
       "antelopes"
     ],
-    "emoji": "🦌"
+    "emoji": "",
+    "audioId": "gl005",
+    "image": "images/pg015_im006.jpg",
+    "imageAlt": "A brown antelope stands with small horns and long legs."
   },
   "attractive": {
     "word": "attractive",
@@ -55,7 +50,8 @@
     "variations": [
       "attractive"
     ],
-    "emoji": "🌸✨"
+    "emoji": "",
+    "audioId": "gl006"
   },
   "beautify": {
     "word": "beautify",
@@ -66,7 +62,8 @@
       "beautified",
       "beautifying"
     ],
-    "emoji": "🌸✨"
+    "emoji": "",
+    "audioId": "gl007"
   },
   "benefit": {
     "word": "benefit",
@@ -75,7 +72,8 @@
       "benefit",
       "benefits"
     ],
-    "emoji": "👍✨"
+    "emoji": "",
+    "audioId": "gl008"
   },
   "breed": {
     "word": "breed",
@@ -85,7 +83,8 @@
       "breeds",
       "breeding"
     ],
-    "emoji": "🦟💧"
+    "emoji": "",
+    "audioId": "gl009"
   },
   "bruises": {
     "word": "bruises",
@@ -94,7 +93,8 @@
       "bruise",
       "bruises"
     ],
-    "emoji": "🩹🤕"
+    "emoji": "",
+    "audioId": "gl010"
   },
   "bucket": {
     "word": "bucket",
@@ -103,7 +103,10 @@
       "bucket",
       "buckets"
     ],
-    "emoji": "🪣💧"
+    "emoji": "",
+    "audioId": "gl011",
+    "image": "images/pg028_im008.jpg",
+    "imageAlt": "A bucket for carrying water."
   },
   "buffaloes": {
     "word": "buffaloes",
@@ -112,7 +115,8 @@
       "buffalo",
       "buffaloes"
     ],
-    "emoji": "🐃"
+    "emoji": "",
+    "audioId": "gl012"
   },
   "bus stop": {
     "word": "bus stop",
@@ -121,7 +125,8 @@
       "bus stop",
       "bus stops"
     ],
-    "emoji": "🚌🚏"
+    "emoji": "",
+    "audioId": "gl013"
   },
   "cattle": {
     "word": "cattle",
@@ -129,7 +134,10 @@
     "variations": [
       "cattle"
     ],
-    "emoji": "🐄"
+    "emoji": "",
+    "audioId": "gl014",
+    "image": "images/pg014_im002.jpg",
+    "imageAlt": "A black-and-white cow standing on grass."
   },
   "caution": {
     "word": "caution",
@@ -138,7 +146,8 @@
       "caution",
       "cautious"
     ],
-    "emoji": "⚠️👀"
+    "emoji": "",
+    "audioId": "gl015"
   },
   "centipede": {
     "word": "centipede",
@@ -147,7 +156,8 @@
       "centipede",
       "centipedes"
     ],
-    "emoji": "🐛"
+    "emoji": "",
+    "audioId": "gl016"
   },
   "children’s crossing": {
     "word": "children’s crossing",
@@ -156,7 +166,10 @@
       "children’s crossing",
       "children crossings"
     ],
-    "emoji": "🚸👧👦"
+    "emoji": "",
+    "audioId": "gl017",
+    "image": "images/pg016_im003.jpg",
+    "imageAlt": "A children’s crossing sign is held above a person standing with one hand out."
   },
   "clean": {
     "word": "clean",
@@ -167,7 +180,8 @@
       "cleaning",
       "cleaned"
     ],
-    "emoji": "🧼✨"
+    "emoji": "",
+    "audioId": "gl018"
   },
   "competency": {
     "word": "competency",
@@ -176,7 +190,8 @@
       "competency",
       "competencies"
     ],
-    "emoji": "✅💡"
+    "emoji": "",
+    "audioId": "gl019"
   },
   "compound": {
     "word": "compound",
@@ -185,7 +200,8 @@
       "compound",
       "compounds"
     ],
-    "emoji": "🏫🌳"
+    "emoji": "",
+    "audioId": "gl020"
   },
   "conserve": {
     "word": "conserve",
@@ -197,7 +213,8 @@
       "conserving",
       "conservation"
     ],
-    "emoji": "🌍🌱"
+    "emoji": "",
+    "audioId": "gl021"
   },
   "curriculum": {
     "word": "curriculum",
@@ -206,7 +223,8 @@
       "curriculum",
       "curricula"
     ],
-    "emoji": "📘🏫"
+    "emoji": "",
+    "audioId": "gl022"
   },
   "cyclist lane": {
     "word": "cyclist lane",
@@ -215,7 +233,8 @@
       "cyclist lane",
       "cyclist lanes"
     ],
-    "emoji": "🚲🛣️"
+    "emoji": "",
+    "audioId": "gl023"
   },
   "danger": {
     "word": "danger",
@@ -225,15 +244,8 @@
       "dangers",
       "dangerous"
     ],
-    "emoji": "⚠️🔥"
-  },
-  "dangerous": {
-    "word": "dangerous",
-    "definition": "Able to cause harm or injury.",
-    "variations": [
-      "dangerous"
-    ],
-    "emoji": "⚠️🚫"
+    "emoji": "",
+    "audioId": "gl024"
   },
   "disease": {
     "word": "disease",
@@ -242,7 +254,8 @@
       "disease",
       "diseases"
     ],
-    "emoji": "🤒🦠"
+    "emoji": "",
+    "audioId": "gl026"
   },
   "dispose": {
     "word": "dispose",
@@ -254,7 +267,8 @@
       "disposing",
       "disposal"
     ],
-    "emoji": "🗑️♻️"
+    "emoji": "",
+    "audioId": "gl027"
   },
   "domestic animals": {
     "word": "domestic animals",
@@ -263,7 +277,8 @@
       "domestic animal",
       "domestic animals"
     ],
-    "emoji": "🏠🐄"
+    "emoji": "",
+    "audioId": "gl028"
   },
   "donkeys": {
     "word": "donkeys",
@@ -272,7 +287,8 @@
       "donkey",
       "donkeys"
     ],
-    "emoji": "🫏"
+    "emoji": "",
+    "audioId": "gl029"
   },
   "dustbin": {
     "word": "dustbin",
@@ -281,7 +297,10 @@
       "dustbin",
       "dustbins"
     ],
-    "emoji": "🗑️📦"
+    "emoji": "",
+    "audioId": "gl030",
+    "image": "images/pg028_im006.jpg",
+    "imageAlt": "A rubbish bin for throwing away waste."
   },
   "dustpan": {
     "word": "dustpan",
@@ -290,7 +309,10 @@
       "dustpan",
       "dustpans"
     ],
-    "emoji": "🧹🪣"
+    "emoji": "",
+    "audioId": "gl031",
+    "image": "images/pg028_im005.jpg",
+    "imageAlt": "A dustpan for picking up dirt."
   },
   "environment": {
     "word": "environment",
@@ -299,7 +321,8 @@
       "environment",
       "environments"
     ],
-    "emoji": "🌍🌳"
+    "emoji": "",
+    "audioId": "gl032"
   },
   "feature": {
     "word": "feature",
@@ -308,7 +331,8 @@
       "feature",
       "features"
     ],
-    "emoji": "⭐👁️"
+    "emoji": "",
+    "audioId": "gl033"
   },
   "flammable": {
     "word": "flammable",
@@ -316,7 +340,8 @@
     "variations": [
       "flammable"
     ],
-    "emoji": "🔥🧯"
+    "emoji": "",
+    "audioId": "gl034"
   },
   "flower": {
     "word": "flower",
@@ -325,7 +350,10 @@
       "flower",
       "flowers"
     ],
-    "emoji": "🌸🌼"
+    "emoji": "",
+    "audioId": "gl035",
+    "image": "images/pg010_im007.jpg",
+    "imageAlt": "Tall sunflower plants with big yellow flowers."
   },
   "forest": {
     "word": "forest",
@@ -334,7 +362,8 @@
       "forest",
       "forests"
     ],
-    "emoji": "🌳🌲"
+    "emoji": "",
+    "audioId": "gl036"
   },
   "fresh air": {
     "word": "fresh air",
@@ -342,7 +371,8 @@
     "variations": [
       "fresh air"
     ],
-    "emoji": "🌬️🍃"
+    "emoji": "",
+    "audioId": "gl037"
   },
   "garden shears": {
     "word": "garden shears",
@@ -351,7 +381,10 @@
       "garden shear",
       "garden shears"
     ],
-    "emoji": "✂️🌸"
+    "emoji": "",
+    "audioId": "gl038",
+    "image": "images/pg027_im008.png",
+    "imageAlt": "A pair of hedge shears for cutting plants."
   },
   "germ": {
     "word": "germ",
@@ -360,7 +393,8 @@
       "germ",
       "germs"
     ],
-    "emoji": "🦠🧼"
+    "emoji": "",
+    "audioId": "gl039"
   },
   "goats": {
     "word": "goats",
@@ -369,7 +403,8 @@
       "goat",
       "goats"
     ],
-    "emoji": "🐐"
+    "emoji": "",
+    "audioId": "gl040"
   },
   "group": {
     "word": "group",
@@ -378,7 +413,8 @@
       "group",
       "groups"
     ],
-    "emoji": "🧩👥"
+    "emoji": "",
+    "audioId": "gl041"
   },
   "habitat": {
     "word": "habitat",
@@ -387,7 +423,8 @@
       "habitat",
       "habitats"
     ],
-    "emoji": "🏞️🐾"
+    "emoji": "",
+    "audioId": "gl042"
   },
   "health": {
     "word": "health",
@@ -396,7 +433,8 @@
       "health",
       "healthy"
     ],
-    "emoji": "💪😊"
+    "emoji": "",
+    "audioId": "gl043"
   },
   "health center": {
     "word": "health center",
@@ -405,7 +443,8 @@
       "health center",
       "health centers"
     ],
-    "emoji": "🏥💙"
+    "emoji": "",
+    "audioId": "gl044"
   },
   "high voltage": {
     "word": "high voltage",
@@ -413,7 +452,8 @@
     "variations": [
       "high voltage"
     ],
-    "emoji": "⚡🚫"
+    "emoji": "",
+    "audioId": "gl045"
   },
   "hippopotamuses": {
     "word": "hippopotamuses",
@@ -423,7 +463,8 @@
       "hippopotamuses",
       "hippos"
     ],
-    "emoji": "🦛"
+    "emoji": "",
+    "audioId": "gl046"
   },
   "hoe": {
     "word": "hoe",
@@ -432,7 +473,10 @@
       "hoe",
       "hoes"
     ],
-    "emoji": "🪴⛏️"
+    "emoji": "",
+    "audioId": "gl047",
+    "image": "images/pg027_im007.jpg",
+    "imageAlt": "A hoe with a long handle."
   },
   "ICT tools": {
     "word": "ICT tools",
@@ -441,7 +485,8 @@
       "ICT tool",
       "ICT tools"
     ],
-    "emoji": "💻📱"
+    "emoji": "",
+    "audioId": "gl048"
   },
   "investigation": {
     "word": "investigation",
@@ -452,7 +497,8 @@
       "investigate",
       "investigating"
     ],
-    "emoji": "🔎🧪"
+    "emoji": "",
+    "audioId": "gl049"
   },
   "living things": {
     "word": "living things",
@@ -461,7 +507,8 @@
       "living thing",
       "living things"
     ],
-    "emoji": "🐄🌱"
+    "emoji": "",
+    "audioId": "gl050"
   },
   "machete": {
     "word": "machete",
@@ -470,7 +517,10 @@
       "machete",
       "machetes"
     ],
-    "emoji": "🔪🌿"
+    "emoji": "",
+    "audioId": "gl051",
+    "image": "images/pg028_im007.jpg",
+    "imageAlt": "A machete with a long metal blade and a wooden handle."
   },
   "malaria": {
     "word": "malaria",
@@ -478,7 +528,8 @@
     "variations": [
       "malaria"
     ],
-    "emoji": "🦟🤒"
+    "emoji": "",
+    "audioId": "gl052"
   },
   "monitor lizard": {
     "word": "monitor lizard",
@@ -487,7 +538,8 @@
       "monitor lizard",
       "monitor lizards"
     ],
-    "emoji": "🦎"
+    "emoji": "",
+    "audioId": "gl053"
   },
   "mosquito": {
     "word": "mosquito",
@@ -496,7 +548,10 @@
       "mosquito",
       "mosquitoes"
     ],
-    "emoji": "🦟"
+    "emoji": "",
+    "audioId": "gl054",
+    "image": "images/pg011_im008.jpg",
+    "imageAlt": "A mosquito."
   },
   "narrow bridge": {
     "word": "narrow bridge",
@@ -505,7 +560,10 @@
       "narrow bridge",
       "narrow bridges"
     ],
-    "emoji": "🌉⚠️"
+    "emoji": "",
+    "audioId": "gl055",
+    "image": "images/pg021_im002.jpg",
+    "imageAlt": "Narrow bridge."
   },
   "non-living things": {
     "word": "non-living things",
@@ -514,7 +572,8 @@
       "non-living thing",
       "non-living things"
     ],
-    "emoji": "🪨🚗"
+    "emoji": "",
+    "audioId": "gl056"
   },
   "objective": {
     "word": "objective",
@@ -523,7 +582,8 @@
       "objective",
       "objectives"
     ],
-    "emoji": "🎯🏁"
+    "emoji": "",
+    "audioId": "gl057"
   },
   "observe": {
     "word": "observe",
@@ -536,19 +596,8 @@
       "observation",
       "observations"
     ],
-    "emoji": "👀🔍"
-  },
-  "observed": {
-    "word": "observed",
-    "definition": "seen carefully or noticed.",
-    "variations": [
-      "observe",
-      "observes",
-      "observed",
-      "observing",
-      "observation"
-    ],
-    "emoji": "👀🔍"
+    "emoji": "",
+    "audioId": "gl058"
   },
   "ostriches": {
     "word": "ostriches",
@@ -557,16 +606,18 @@
       "ostrich",
       "ostriches"
     ],
-    "emoji": "🐦🏃"
+    "emoji": "",
+    "audioId": "gl060"
   },
   "parasite": {
     "word": "parasite",
-    "definition": "A very small living thing that lives in or on another living thing and can cause disease.",
+    "definition": "A living thing that lives in or on another living thing and gets food from it.",
     "variations": [
       "parasite",
       "parasites"
     ],
-    "emoji": "🦠🔬"
+    "emoji": "",
+    "audioId": "gl061"
   },
   "pedestrian crossing": {
     "word": "pedestrian crossing",
@@ -575,7 +626,10 @@
       "pedestrian crossing",
       "pedestrian crossings"
     ],
-    "emoji": "🚶🛣️"
+    "emoji": "",
+    "audioId": "gl062",
+    "image": "images/pg018_im003.jpg",
+    "imageAlt": "Children cross the road on the zebra crossing when the light is green."
   },
   "pit": {
     "word": "pit",
@@ -584,7 +638,8 @@
       "pit",
       "pits"
     ],
-    "emoji": "🕳️🌍"
+    "emoji": "",
+    "audioId": "gl063"
   },
   "plant": {
     "word": "plant",
@@ -593,7 +648,10 @@
       "plant",
       "plants"
     ],
-    "emoji": "🌱🌿"
+    "emoji": "",
+    "audioId": "gl064",
+    "image": "images/pg010_im003.jpg",
+    "imageAlt": "A banana plant with a bunch of green bananas."
   },
   "precaution": {
     "word": "precaution",
@@ -602,16 +660,8 @@
       "precaution",
       "precautions"
     ],
-    "emoji": "🛡️⚠️"
-  },
-  "precautions": {
-    "word": "precautions",
-    "definition": "things you do in advance to stay safe and avoid danger.",
-    "variations": [
-      "precaution",
-      "precautions"
-    ],
-    "emoji": "🛡️⚠️"
+    "emoji": "",
+    "audioId": "gl065"
   },
   "prevent": {
     "word": "prevent",
@@ -623,7 +673,8 @@
       "preventing",
       "prevention"
     ],
-    "emoji": "🛡️✅"
+    "emoji": "",
+    "audioId": "gl067"
   },
   "priority": {
     "word": "priority",
@@ -632,7 +683,8 @@
       "priority",
       "priorities"
     ],
-    "emoji": "⭐✅"
+    "emoji": "",
+    "audioId": "gl068"
   },
   "protect": {
     "word": "protect",
@@ -644,7 +696,8 @@
       "protecting",
       "protection"
     ],
-    "emoji": "🛡️💚"
+    "emoji": "",
+    "audioId": "gl069"
   },
   "railway crossing": {
     "word": "railway crossing",
@@ -653,7 +706,10 @@
       "railway crossing",
       "railway crossings"
     ],
-    "emoji": "🚆⚠️"
+    "emoji": "",
+    "audioId": "gl070",
+    "image": "images/pg021_im004.jpg",
+    "imageAlt": "Railway crossing ahead."
   },
   "rake": {
     "word": "rake",
@@ -662,7 +718,10 @@
       "rake",
       "rakes"
     ],
-    "emoji": "🍂🧹"
+    "emoji": "",
+    "audioId": "gl071",
+    "image": "images/pg027_im002.jpg",
+    "imageAlt": "A rake with a long handle and metal teeth."
   },
   "resource": {
     "word": "resource",
@@ -671,7 +730,8 @@
       "resource",
       "resources"
     ],
-    "emoji": "📚🛠️"
+    "emoji": "",
+    "audioId": "gl072"
   },
   "restrict": {
     "word": "restrict",
@@ -684,7 +744,8 @@
       "restriction",
       "restrictions"
     ],
-    "emoji": "🚫⛔"
+    "emoji": "",
+    "audioId": "gl073"
   },
   "road safety signs": {
     "word": "road safety signs",
@@ -693,7 +754,8 @@
       "road safety sign",
       "road safety signs"
     ],
-    "emoji": "🚦🛣️"
+    "emoji": "",
+    "audioId": "gl074"
   },
   "road users": {
     "word": "road users",
@@ -702,7 +764,8 @@
       "road user",
       "road users"
     ],
-    "emoji": "🚶🚲🚗"
+    "emoji": "",
+    "audioId": "gl075"
   },
   "road work ahead": {
     "word": "road work ahead",
@@ -710,7 +773,10 @@
     "variations": [
       "road work ahead"
     ],
-    "emoji": "🚧⚠️"
+    "emoji": "",
+    "audioId": "gl076",
+    "image": "images/pg021_im003.jpg",
+    "imageAlt": "Road work ahead."
   },
   "role-play": {
     "word": "role-play",
@@ -720,7 +786,8 @@
       "role-plays",
       "role play"
     ],
-    "emoji": "🎭🗣️"
+    "emoji": "",
+    "audioId": "gl077"
   },
   "safety sign": {
     "word": "safety sign",
@@ -729,16 +796,8 @@
       "safety sign",
       "safety signs"
     ],
-    "emoji": "⚠️🪧"
-  },
-  "safety signs": {
-    "word": "safety signs",
-    "definition": "Signs that give warnings or instructions to help people stay safe.",
-    "variations": [
-      "safety sign",
-      "safety signs"
-    ],
-    "emoji": "⚠️🛑"
+    "emoji": "",
+    "audioId": "gl078"
   },
   "scorpion": {
     "word": "scorpion",
@@ -747,7 +806,8 @@
       "scorpion",
       "scorpions"
     ],
-    "emoji": "🦂"
+    "emoji": "",
+    "audioId": "gl080"
   },
   "scrub": {
     "word": "scrub",
@@ -758,7 +818,8 @@
       "scrubbed",
       "scrubbing"
     ],
-    "emoji": "🧽🧼"
+    "emoji": "",
+    "audioId": "gl081"
   },
   "sheep": {
     "word": "sheep",
@@ -766,7 +827,10 @@
     "variations": [
       "sheep"
     ],
-    "emoji": "🐑"
+    "emoji": "",
+    "audioId": "gl082",
+    "image": "images/pg014_im005.jpg",
+    "imageAlt": "A woolly sheep standing and looking forward."
   },
   "slasher": {
     "word": "slasher",
@@ -775,7 +839,10 @@
       "slasher",
       "slashers"
     ],
-    "emoji": "🌾🛠️"
+    "emoji": "",
+    "audioId": "gl083",
+    "image": "images/pg031_im003.jpg",
+    "imageAlt": "A slasher for cutting long grass."
   },
   "slippery": {
     "word": "slippery",
@@ -783,16 +850,22 @@
     "variations": [
       "slippery"
     ],
-    "emoji": "💧⚠️"
+    "emoji": "",
+    "audioId": "gl084",
+    "image": "images/pg023_im007.jpg",
+    "imageAlt": "A man mops a wet floor while a woman is nearby. A warning sign shows a person slipping. It warns people to keep away from the wet floor so they do not slip and fall."
   },
   "soap": {
     "word": "soap",
-    "definition": "a cleaning substance used to remove dirt and kill germs.",
+    "definition": "A cleaning substance used with water to wash dirt and germs away.",
     "variations": [
       "soap",
       "soaps"
     ],
-    "emoji": "🧼🫧"
+    "emoji": "",
+    "audioId": "gl085",
+    "image": "images/pg027_im004.jpg",
+    "imageAlt": "A container of liquid soap."
   },
   "stagnant water": {
     "word": "stagnant water",
@@ -800,7 +873,8 @@
     "variations": [
       "stagnant water"
     ],
-    "emoji": "💧🪣"
+    "emoji": "",
+    "audioId": "gl086"
   },
   "struck": {
     "word": "struck",
@@ -811,7 +885,8 @@
       "struck",
       "striking"
     ],
-    "emoji": "💥🏍️"
+    "emoji": "",
+    "audioId": "gl087"
   },
   "surroundings": {
     "word": "surroundings",
@@ -820,7 +895,8 @@
       "surrounding",
       "surroundings"
     ],
-    "emoji": "🏡🌳"
+    "emoji": "",
+    "audioId": "gl088"
   },
   "syllabus": {
     "word": "syllabus",
@@ -830,7 +906,8 @@
       "syllabuses",
       "syllabi"
     ],
-    "emoji": "📝📖"
+    "emoji": "",
+    "audioId": "gl089"
   },
   "toilet": {
     "word": "toilet",
@@ -839,7 +916,8 @@
       "toilet",
       "toilets"
     ],
-    "emoji": "🚽"
+    "emoji": "",
+    "audioId": "gl090"
   },
   "toxic": {
     "word": "toxic",
@@ -848,7 +926,10 @@
       "toxic",
       "toxicity"
     ],
-    "emoji": "☠️⚠️"
+    "emoji": "",
+    "audioId": "gl091",
+    "image": "images/pg025_im003.jpg",
+    "imageAlt": "Poison. It is very dangerous."
   },
   "traffic light": {
     "word": "traffic light",
@@ -857,7 +938,10 @@
       "traffic light",
       "traffic lights"
     ],
-    "emoji": "🚦"
+    "emoji": "",
+    "audioId": "gl092",
+    "image": "images/pg016_im004.jpg",
+    "imageAlt": "A traffic light character shows a green light and lifts both arms."
   },
   "transmit": {
     "word": "transmit",
@@ -869,7 +953,8 @@
       "transmitting",
       "transmission"
     ],
-    "emoji": "🦟➡️"
+    "emoji": "",
+    "audioId": "gl093"
   },
   "treatment": {
     "word": "treatment",
@@ -878,7 +963,8 @@
       "treatment",
       "treatments"
     ],
-    "emoji": "💊🏥"
+    "emoji": "",
+    "audioId": "gl094"
   },
   "tree": {
     "word": "tree",
@@ -887,7 +973,8 @@
       "tree",
       "trees"
     ],
-    "emoji": "🌳"
+    "emoji": "",
+    "audioId": "gl095"
   },
   "twig broom": {
     "word": "twig broom",
@@ -896,7 +983,10 @@
       "twig broom",
       "twig brooms"
     ],
-    "emoji": "🧹🌿"
+    "emoji": "",
+    "audioId": "gl096",
+    "image": "images/pg030_im003.jpg",
+    "imageAlt": "A twig broom for sweeping waste away."
   },
   "unsafe water": {
     "word": "unsafe water",
@@ -904,7 +994,10 @@
     "variations": [
       "unsafe water"
     ],
-    "emoji": "🚱💧"
+    "emoji": "",
+    "audioId": "gl097",
+    "image": "images/pg025_im002.jpg",
+    "imageAlt": "Do not drink this water."
   },
   "warn": {
     "word": "warn",
@@ -916,7 +1009,8 @@
       "warning",
       "warnings"
     ],
-    "emoji": "⚠️📢"
+    "emoji": "",
+    "audioId": "gl098"
   },
   "waste": {
     "word": "waste",
@@ -926,7 +1020,8 @@
       "wastes",
       "wasteful"
     ],
-    "emoji": "🗑️♻️"
+    "emoji": "",
+    "audioId": "gl099"
   },
   "watering can": {
     "word": "watering can",
@@ -935,7 +1030,10 @@
       "watering can",
       "watering cans"
     ],
-    "emoji": "🪴💧"
+    "emoji": "",
+    "audioId": "gl100",
+    "image": "images/pg028_im010.jpg",
+    "imageAlt": "A watering can for watering plants."
   },
   "wild animals": {
     "word": "wild animals",
@@ -944,6 +1042,135 @@
       "wild animal",
       "wild animals"
     ],
-    "emoji": "🌿🦁"
+    "emoji": "",
+    "audioId": "gl101"
+  },
+  "broom": {
+    "word": "broom",
+    "definition": "A tool with a long handle and a brush or bundle of twigs, used for sweeping.",
+    "variations": [
+      "broom",
+      "brooms"
+    ],
+    "emoji": "",
+    "audioId": "gl102",
+    "image": "images/pg028_im009.jpg",
+    "imageAlt": "A broom for sweeping."
+  },
+  "grass": {
+    "word": "grass",
+    "definition": "A plant with narrow green leaves that often covers the ground.",
+    "variations": [
+      "grass",
+      "grasses"
+    ],
+    "emoji": "",
+    "audioId": "gl103"
+  },
+  "soil": {
+    "word": "soil",
+    "definition": "The loose material on the ground in which many plants grow.",
+    "variations": [
+      "soil"
+    ],
+    "emoji": "",
+    "audioId": "gl104"
+  },
+  "seed": {
+    "word": "seed",
+    "definition": "The part of a plant from which a new plant can grow.",
+    "variations": [
+      "seed",
+      "seeds"
+    ],
+    "emoji": "",
+    "audioId": "gl105"
+  },
+  "seedling": {
+    "word": "seedling",
+    "definition": "A young plant that has started growing from a seed.",
+    "variations": [
+      "seedling",
+      "seedlings"
+    ],
+    "emoji": "",
+    "audioId": "gl106"
+  },
+  "emergency exit": {
+    "word": "emergency exit",
+    "definition": "A way out of a building that people can use quickly when there is danger.",
+    "variations": [
+      "emergency exit",
+      "emergency exits"
+    ],
+    "emoji": "",
+    "audioId": "gl107",
+    "image": "images/pg023_im006.jpg",
+    "imageAlt": "People run out of a building through the emergency exit while a fire burns inside."
+  },
+  "electricity": {
+    "word": "electricity",
+    "definition": "A form of energy used to power lights and machines. Electrical equipment can be dangerous to touch.",
+    "variations": [
+      "electricity",
+      "electrical"
+    ],
+    "emoji": "",
+    "audioId": "gl108",
+    "image": "images/pg025_im007.jpg",
+    "imageAlt": "Warning: electricity danger."
+  },
+  "cyclist": {
+    "word": "cyclist",
+    "definition": "A person who rides a bicycle.",
+    "variations": [
+      "cyclist",
+      "cyclists"
+    ],
+    "emoji": "",
+    "audioId": "gl109"
+  },
+  "bicycle warning sign": {
+    "word": "bicycle warning sign",
+    "definition": "A road sign that warns road users to watch for people riding bicycles.",
+    "variations": [
+      "bicycle warning sign",
+      "bicycle warning signs"
+    ],
+    "emoji": "",
+    "audioId": "gl110",
+    "image": "images/pg017_im008.jpg",
+    "imageAlt": "A cartoon character holds a triangular warning sign with a bicycle symbol. The sign warns road users to watch for cyclists."
+  },
+  "pedestrian": {
+    "word": "pedestrian",
+    "definition": "A person who is walking, especially beside or across a road.",
+    "variations": [
+      "pedestrian",
+      "pedestrians"
+    ],
+    "emoji": "",
+    "audioId": "gl111"
+  },
+  "zebra crossing": {
+    "word": "zebra crossing",
+    "definition": "A marked part of a road where people can cross, usually shown by stripes.",
+    "variations": [
+      "zebra crossing",
+      "zebra crossings"
+    ],
+    "emoji": "",
+    "audioId": "gl112",
+    "image": "images/pg018_im003.jpg",
+    "imageAlt": "Children cross the road on the zebra crossing when the light is green."
+  },
+  "ICT": {
+    "word": "ICT",
+    "definition": "Information and communication technology: tools such as computers, phones and radios used to find and share information.",
+    "variations": [
+      "ICT"
+    ],
+    "emoji": "",
+    "audioId": "gl113"
   }
 }

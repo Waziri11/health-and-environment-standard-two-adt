@@ -1,0 +1,15 @@
+{
+  "name": "health-and-environment-standard-two-reader",
+  "private": true,
+  "version": "17.0.0",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "dev": "node scripts/serve.cjs",
+    "check": "python3 scripts/verify_deployment.py && python3 scripts/verify_review_fixes.py && node scripts/audit_audio.js",
+    "test:reader": "node scripts/test_reader.cjs",
+    "test:media": "node scripts/test_media.cjs",
+    "test:offline": "node scripts/test_offline.cjs",
+    "test:activities": "node scripts/test_activities_glossary.cjs",
+    "test:zoom": "node scripts/test_zoom.cjs"
+  }
+}

@@ -12,6 +12,8 @@ const files = [
   'assets/config.json',
   'content/pages.json',
   'content/toc.json',
+  'content/sign-segments.json',
+  'content/sign-framing.json',
   ...readerPages.map((entry) => entry.href),
   'assets/interface_translations/en/interface_translations.json',
   'content/i18n/en/texts.json',
